@@ -1,2 +1,6 @@
+# macOS stuff
+.DS_Store
+*/.DS_Store
+
 # build folder for the compiled program
 build/
